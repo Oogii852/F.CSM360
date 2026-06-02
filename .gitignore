@@ -1,0 +1,40 @@
+# =========================================================================
+# Maven Specific
+# =========================================================================
+# Ignore the entire build output directory
+target/
+
+# Ignore Maven release plugin tracking files
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Ignore specific dependency configurations
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Avoid ignoring the Maven wrapper execution JAR file
+!/.mvn/wrapper/maven-wrapper.jar
+
+# =========================================================================
+# IDE and Editor Specific (Optional but highly recommended)
+# =========================================================================
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.metadata/
+.classpath
+.project
+.settings/
+*.launch
+
+### Visual Studio Code ###
+.vscode/
